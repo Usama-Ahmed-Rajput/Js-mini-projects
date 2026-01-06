@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>3 Mini Projects</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- 1️⃣ Counter -->
+  <div class="card">
+    <h2>Counter</h2>
+    <h1 id="count">0</h1>
+    <button class="green" onclick="increase()">+</button>
+    <button class="red" onclick="decrease()">-</button>
+    <button class="blue" onclick="reset()">Reset</button>
+  </div>
+
+  <!-- 2️⃣ Show Password -->
+  <div class="card">
+  <h2>Login</h2>
+
+  <input type="email" placeholder="Enter your Email">
+  <div class="password-box">
+    <input type="password" id="password" placeholder="Enter your password">
+    <i class="fa-solid fa-eye" id="eye" onclick="togglePassword()"></i>
+  </div>
+</div>
+
+  <!-- 3️⃣ Number Checker -->
+  <div class="card"> 
+    <h2>Number Checker</h2>
+    <input type="number" id="num" placeholder="Enter number">
+    <button class="blue" onclick="checkNumber()">Check Number</button>
+    <div class="result" id="result"></div>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
